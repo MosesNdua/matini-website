@@ -1,0 +1,8 @@
+Create a html file
+code the matini website into one page
+link different sections of the website using in the header for proper navigation
+Create a CSS file and link into the html document
+open Xampp and create a database using and table giving correct data types(Mysql)
+Connect the database to the html file so when data is entered it can be filled in the database
+Use PHP 
+Run the website and submit the table data
